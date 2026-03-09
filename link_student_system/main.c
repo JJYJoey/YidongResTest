@@ -6,7 +6,7 @@ int main(int argc, char** argv) {
 
 	int choice = -1;
 
-	printf("*********学生成绩管理系统*********\n");
+	printf("*********学生成绩管理修改测试系统*********\n");
 
 	while(choice != 0) {
 //		3.函数的调用
